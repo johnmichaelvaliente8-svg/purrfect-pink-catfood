@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cat Food Shop (10 Varieties in ₱) | Purrfect Pink</title>
+  <meta name="description" content="Browse 10 kinds of dry cat food, wet pouches, kitten mousse, urinary formulas, and freeze-dried treats priced in Philippine Pesos (₱)." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">🐾 Purrfect Pink</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html" class="active">Cat Food Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-outline btn-sm" onclick="openOrdersModal()">📦 Orders</button>
+        <button class="btn btn-sm" onclick="openCartModal()">🛒 Cart (<span class="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Our 10 Signature Cat Foods 🐾</h1>
+    <p class="section-subtitle">All prices listed in Philippine Pesos (₱) • Pay securely via GCash QR</p>
+
+    <div class="filter-bar">
+      <input type="text" id="search-input" placeholder="Search salmon, kitten, hairball..." oninput="renderProductsPage()" />
+      <select id="category-filter" onchange="renderProductsPage()">
+        <option value="All">All Categories (10)</option>
+        <option value="Dry Food">Dry Food</option>
+        <option value="Wet Food">Wet Food</option>
+        <option value="Kitten">Kitten</option>
+        <option value="Specialty">Specialty Care</option>
+        <option value="Treats">Treats</option>
+      </select>
+    </div>
+
+    <div id="all-products" class="grid-3"></div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>🐾 Purrfect Pink Cat Food</h3>
+        <p style="font-size:0.9rem; margin-top:0.5rem;">Need help choosing? Click "Ask PurrBot AI" at the bottom right!</p>
+      </div>
+      <div>
+        <h4>Social Media</h4>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
