@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Purrfect Pink Cat Food Store | Premium Cat Food in PHP (₱)</title>
+  <meta name="description" content="Shop 10+ nutritious, vet-approved cat food varieties in the Philippines. Affordable prices in Pesos (₱) with fast GCash QR checkout." />
+  <meta name="keywords" content="cat food Philippines, kitten food, hairball control cat food, urinary cat food, buy cat food GCash, pink cat shop" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Purrfect Pink Cat Food Store" />
+  <meta property="og:description" content="Healthy, delicious cat food in Philippine Pesos (₱). Order online via GCash!" />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "PetStore",
+    "name": "Purrfect Pink Cat Food Store",
+    "priceRange": "₱180 - ₱720",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Tagum City",
+      "addressRegion": "Davao del Norte",
+      "addressCountry": "PH"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">🐾 Purrfect Pink</a>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Cat Food Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-outline btn-sm" onclick="openOrdersModal()">📦 Orders</button>
+        <button class="btn btn-sm" onclick="openCartModal()">🛒 Cart (<span class="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Healthy, Happy Cats Start With Purrfect Pink 🎀</h1>
+    <p>Nutritious dry kibble, creamy kitten mousses, urinary care formulas, and freeze-dried treats — priced honestly in Philippine Pesos (₱) with instant GCash QR checkout.</p>
+    <a href="products.html" class="btn" style="background:white; color:var(--pink-600); font-size:1.1rem;">Shop All 10 Cat Foods →</a>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title">Best-Selling Cat Food</h2>
+    <p class="section-subtitle">Vet-formulated recipes loved by indoor cats and kittens across the Philippines</p>
+    <div id="featured-products" class="grid-3"></div>
+    <div style="text-align:center; margin-top:2rem;">
+      <a href="products.html" class="btn">View All 10 Varieties</a>
+    </div>
+
+    <hr style="border:none; border-top:2px dashed var(--pink-200); margin:3.5rem 0;" />
+
+    <h2 class="section-title">Happy Cat Parents & Reviews</h2>
+    <p class="section-subtitle">Real feedback from verified GCash customers</p>
+    <div id="reviews-container" class="grid-3"></div>
+
+    <div class="card" style="max-width:600px; margin:2.5rem auto 0;">
+      <h3 style="color:var(--pink-700); margin-bottom:1rem;">✍️ Leave a Cat Food Review</h3>
+      <form onsubmit="submitReview(event)">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="rev-name" required placeholder="e.g., Sofia M." />
+        </div>
+        <div class="form-group">
+          <label>Your Cat's Name & Breed</label>
+          <input type="text" id="rev-cat" required placeholder="e.g., Lily (Puspin)" />
+        </div>
+        <div class="form-group">
+          <label>Rating</label>
+          <select id="rev-rating">
+            <option value="5">★★★★★ (5/5)</option>
+            <option value="4">★★★★☆ (4/5)</option>
+            <option value="3">★★★☆☆ (3/5)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Review</label>
+          <textarea id="rev-comment" rows="3" required placeholder="How did your cat enjoy the food?"></textarea>
+        </div>
+        <button type="submit" class="btn">Post Review</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>🐾 Purrfect Pink Cat Food</h3>
+        <p style="font-size:0.9rem; margin-top:0.5rem;">Premium feline nutrition delivered fresh to your doorstep. Secure GCash payments via L..D... C. M.......</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="products.html" style="color:white;">Cat Food Catalog (10 Items)</a></p>
+        <p><a href="about.html" style="color:white;">Our Story</a></p>
+        <p><a href="contact.html" style="color:white;">Customer Care & Map</a></p>
+      </div>
+      <div>
+        <h4>Connect With Us</h4>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
