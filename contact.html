@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Customer Service | Purrfect Pink Cat Food</title>
+  <meta name="description" content="Contact Purrfect Pink Cat Food Store for order tracking, bulk cat food inquiries, or nutrition help." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">🐾 Purrfect Pink</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Cat Food Shop</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-outline btn-sm" onclick="openOrdersModal()">📦 Orders</button>
+        <button class="btn btn-sm" onclick="openCartModal()">🛒 Cart (<span class="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Contact & Customer Support 💌</h1>
+    <p class="section-subtitle">Questions about your GCash order or cat's diet? We're here to help!</p>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3 style="color:var(--pink-700); margin-bottom:1rem;">Send Us a Message</h3>
+        <form onsubmit="submitContactForm(event)">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" id="contact-name" required placeholder="Maria Clara" />
+          </div>
+          <div class="form-group">
+            <label>Email or Mobile Number</label>
+            <input type="text" id="contact-email" required placeholder="maria@email.com / 0917..." />
+          </div>
+          <div class="form-group">
+            <label>Inquiry Topic</label>
+            <select id="contact-topic">
+              <option value="Order & GCash Verification">Order & GCash Verification</option>
+              <option value="Cat Food Nutrition Advice">Cat Food Nutrition Advice</option>
+              <option value="Bulk / Reseller Inquiry">Bulk / Reseller Inquiry</option>
+              <option value="Return / Customer Service">Return / Customer Service</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea id="contact-message" rows="4" required placeholder="Include your Order ID if asking about a delivery..."></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+
+      <div>
+        <div class="card" style="margin-bottom:1.5rem;">
+          <h3 style="color:var(--pink-700); margin-bottom:0.5rem;">📍 Store Location & Hours</h3>
+          <p><strong>Address:</strong> Apokon Road, Tagum City, Davao del Norte, Philippines</p>
+          <p><strong>Hours:</strong> Monday – Sunday, 8:00 AM – 7:00 PM</p>
+          <p><strong>GCash Official Merchant:</strong> L..D... C. M.......</p>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" rel="noopener" style="background:var(--pink-600);">Facebook Page</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" style="background:var(--pink-600);">Instagram</a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener" style="background:var(--pink-600);">TikTok</a>
+          </div>
+        </div>
+
+        <iframe
+          class="map-frame"
+          title="Purrfect Pink Store Map"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=125.7900%2C7.4350%2C125.8250%2C7.4600&layer=mapnik&marker=7.4478%2C125.8078">
+        </iframe>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>🐾 Purrfect Pink Cat Food</h3>
+        <p style="font-size:0.9rem; margin-top:0.5rem;">Customer care & fast delivery across the Philippines.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
