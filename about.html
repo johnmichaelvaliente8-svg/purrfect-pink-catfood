@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Purrfect Pink Cat Food Store</title>
+  <meta name="description" content="Learn about Purrfect Pink Cat Food Store, our feline nutrition standards, and our commitment to cat lovers in the Philippines." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">🐾 Purrfect Pink</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About Us</a></li>
+          <li><a href="products.html">Cat Food Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-outline btn-sm" onclick="openOrdersModal()">📦 Orders</button>
+        <button class="btn btn-sm" onclick="openCartModal()">🛒 Cart (<span class="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">About Purrfect Pink 🎀</h1>
+    <p class="section-subtitle">Founded by cat lovers dedicated to affordable, vet-approved nutrition</p>
+
+    <div class="grid-2" style="align-items:center;">
+      <div class="card">
+        <h2 style="color:var(--pink-600); margin-bottom:1rem;">Our Mission</h2>
+        <p style="margin-bottom:1rem;">
+          Purrfect Pink started with a simple goal: every Puspin, Persian, Siamese, and Scottish Fold deserves real meat, taurine-rich meals, and clean hydration without overpriced pet store markups.
+        </p>
+        <p>
+          We curate 10 specialized cat food varieties—ranging from creamy kitten mousses to urinary tract support kibble—with transparent Philippine Peso (₱) pricing and instant GCash QR checkout.
+        </p>
+      </div>
+
+      <div class="card" style="background:var(--pink-100);">
+        <h3 style="color:var(--pink-700); margin-bottom:1rem;">Why Cat Parents Trust Us</h3>
+        <ul style="padding-left:1.25rem; display:flex; flex-direction:column; gap:0.75rem;">
+          <li><strong>100% Real Protein First:</strong> Salmon, tuna, mackerel, duck, and chicken as primary ingredients.</li>
+          <li><strong>Taurine & Omega-3 Enriched:</strong> Essential for feline eyesight, heart health, and silky fur.</li>
+          <li><strong>AI Nutrition Guidance:</strong> Use our built-in PurrBot AI anytime to match food to your cat's age.</li>
+          <li><strong>Fast GCash Verification:</strong> Direct QR payment to <b>L..D... C. M.......</b> with live order tracking.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>🐾 Purrfect Pink Cat Food</h3>
+        <p style="font-size:0.9rem; margin-top:0.5rem;">Healthy cats, happy homes across the Philippines.</p>
+      </div>
+      <div>
+        <h4>Follow Our Cat Community</h4>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
